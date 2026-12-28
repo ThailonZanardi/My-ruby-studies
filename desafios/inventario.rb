@@ -1,14 +1,16 @@
-puts "Quantas caixas foram recebidas?"
+# frozen_string_literal: true
+
+puts 'Quantas caixas foram recebidas?'
 qnd_de_caixas = gets.chomp.to_i
 
-puts "Quantos itens por caixa?"
+puts 'Quantos itens por caixa?'
 qnd_itens_por_caixa = gets.chomp.to_i
 
-puts "Quantas caixas foram recebidas danificadas?"
+puts 'Quantas caixas foram recebidas danificadas?'
 qnd_caixas_danificadas = gets.chomp.to_i
 
 if qnd_caixas_danificadas > qnd_de_caixas
-  puts "Erro!! O número de caixas danificadas não pode ser maior que o número de caixas recebidas."
+  puts 'Erro!! O número de caixas danificadas não pode ser maior que o número de caixas recebidas.'
   exit
 end
 

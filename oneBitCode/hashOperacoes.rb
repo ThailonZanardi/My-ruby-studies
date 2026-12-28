@@ -1,4 +1,6 @@
-movie = {:name => "Super Mario Bross", :year => 2023}
+# frozen_string_literal: true
+
+movie = { name: 'Super Mario Bross', year: 2023 }
 puts movie
 
 # Trabalhar com tamanho
@@ -14,7 +16,7 @@ puts movie.max
 puts movie.fetch(:name)
 
 # Adicionar novo item
-movie.store(:genre, "Aventura")
+movie.store(:genre, 'Aventura')
 movie.store(:rating, 5.0)
 puts movie
 
@@ -23,5 +25,5 @@ movie.delete(:rating)
 puts movie
 
 # Limpar os dados
-movie.clear()
+movie.clear
 puts movie

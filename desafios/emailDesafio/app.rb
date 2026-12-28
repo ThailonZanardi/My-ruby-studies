@@ -1,32 +1,32 @@
-require "json"
+# frozen_string_literal: true
 
-file = File.read("emails.json")
+require 'json'
+
+file = File.read('emails.json')
 
 users = JSON.parse(file)
 
 valid_emails = []
 
 users.each do |user|
-  email = user["email"]
+  email = user['email']
 
   next unless email
 
   email = email.strip
   email = email.downcase
 
-  if email.include?("@")
-    username, domain = email.split("@")
-    # puts email
+  next unless email.include?('@')
 
-    if username && domain && !username.empty? && domain.include?(".")
-      valid_emails << email
-    end
-  end
+  username, domain = email.split('@')
+  # puts email
+
+  valid_emails << email if username && domain && !username.empty? && domain.include?('.')
 end
 
 valid_emails.uniq!
 
-puts "Valid emails:"
+puts 'Valid emails:'
 
 valid_emails.each do |email|
   puts email
