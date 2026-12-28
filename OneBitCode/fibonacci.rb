@@ -4,9 +4,9 @@ puts 'Digite um número'
 number = gets.chomp.to_i
 
 fib = 1
-fibPrev = 0
+fib_prev = 0
 
 while fib <= number
   puts fib
-  fibPrev, fib = fib, fib + fibPrev
+  fib_prev, fib = fib, fib + fib_prev
 end

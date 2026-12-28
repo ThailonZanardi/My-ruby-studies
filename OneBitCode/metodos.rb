@@ -1,10 +1,10 @@
 # frozen_string_literal: true
 
-def rating_movie(qtdRating)
+def rating_movie(qtd_rating)
   puts 'Informe o nome do filme: '
   movie_name = gets.chomp
   sum = 0
-  (1..qtdRating).each do |_|
+  (1..qtd_rating).each do |_|
     puts 'Digite a nota para o filme:'
     note = gets.chomp.to_f
     sum += note

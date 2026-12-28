@@ -29,5 +29,5 @@ pair = lambda(&:even?)
 puts pair.call(5)
 
 # Dividindo numeros
-divNum = ->(x, y) { x / y }
-puts divNum.call(20, 2)
+div_num = ->(x, y) { x / y }
+puts div_num.call(20, 2)
