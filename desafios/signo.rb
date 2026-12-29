@@ -1,6 +1,5 @@
 # frozen_string_literal: true
 
-# Ainda não está pronto, faltam algumas validações
 result = ''
 
 loop do
@@ -10,10 +9,21 @@ loop do
   puts '0 - Sair'
   print 'Opção: '
 
-  option = gets.chomp.to_i
+  begin
+    option = Integer(gets.chomp)
+  rescue ArgumentError
+    result = 'Entrada inválida! Digite um número.'
+    system 'clear'
+    next
+  end
 
   break if option.zero?
-  next unless option == 1
+
+  unless option == 1
+    result = 'Opção inválida! Digite um número entre 0 e 1.'
+    system 'clear'
+    next
+  end
 
   puts 'Digite o mês do seu nascimento'
   month = gets.chomp.to_i
@@ -43,7 +53,7 @@ loop do
   when 4
     if (1..19).include?(day)
       signo = 'Áries'
-    elsif (20..31).include?(day)
+    elsif (20..30).include?(day)
       signo = 'Touro'
     end
   when 5
@@ -55,7 +65,7 @@ loop do
   when 6
     if (1..20).include?(day)
       signo = 'Gêmeos'
-    elsif (21..31).include?(day)
+    elsif (21..30).include?(day)
       signo = 'Câncer'
     end
   when 7
@@ -73,7 +83,7 @@ loop do
   when 9
     if (1..22).include?(day)
       signo = 'Virgem'
-    elsif (23..31).include?(day)
+    elsif (23..30).include?(day)
       signo = 'Libra'
     end
   when 10
@@ -85,7 +95,7 @@ loop do
   when 11
     if (1..21).include?(day)
       signo = 'Escorpião'
-    elsif (22..31).include?(day)
+    elsif (22..30).include?(day)
       signo = 'Sagitário'
     end
   when 12
