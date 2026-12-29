@@ -9,16 +9,21 @@ loop do
   puts '0 - Sair'
   print 'Opção: '
 
+  # begin é usado para tratar exceções
   begin
+    # .to_i converte a entrada para um número, mas converte uma letra para 0, já Integer não
     option = Integer(gets.chomp)
   rescue ArgumentError
+    # rescue captura a exceção
     result = 'Entrada inválida! Digite um número.'
     system 'clear'
+    # next retorna para o início do loop
     next
   end
 
   break if option.zero?
 
+  # se a opção for diferente de 1 a opção é invalida
   unless option == 1
     result = 'Opção inválida! Digite um número entre 0 e 1.'
     system 'clear'
