@@ -1,0 +1,21 @@
+GEM
+  remote: https://rubygems.org/
+  specs:
+    cpf_cnpj (1.1.0)
+    os (1.1.4)
+
+PLATFORMS
+  ruby
+  x86_64-linux
+
+DEPENDENCIES
+  cpf_cnpj
+  os
+
+CHECKSUMS
+  bundler (4.1.4) sha256=06422046a19bb67b046795d744a662f01d03a7c5e8ef44afbc3431f31c8dee2f
+  cpf_cnpj (1.1.0) sha256=42fb902045b61819160555d5c7b47a951a39fc9d6a1c995909e3360d6ef7857b
+  os (1.1.4) sha256=57816d6a334e7bd6aed048f4b0308226c5fb027433b67d90a9ab435f35108d3f
+
+BUNDLED WITH
+  4.1.4
